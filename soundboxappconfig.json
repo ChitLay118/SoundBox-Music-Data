@@ -1,0 +1,17 @@
+{
+  "app_status": {
+    "is_maintenance": false,
+    "maintenance_title": "App ခေတ္တပိတ်ထားပါသည်",
+    "maintenance_message": "စနစ်ပိုင်းဆိုင်ရာ ပြုပြင်မွမ်းမံမှုများ ပြုလုပ်နေပါသဖြင့် ခေတ္တစောင့်ဆိုင်းပေးပါ။",
+    "contact_url": "https://t.me/appcreator24myanmar"
+  },
+  "app_update": {
+    "latest_version_code": 2,
+    "latest_version_name": "2.0.0",
+    "force_update": false,
+    "update_title": "ဗားရှင်းအသစ် ထွက်ရှိပါပြီ (v2.0.0)",
+    "release_notes": "• သီချင်းအသစ်များနှင့် အသံပိုင်းဆိုင်ရာ ပိုမိုကောင်းမွန်အောင် ပြင်ဆင်ထားပါသည်။\n• Bug အနည်းငယ် ရှင်းလင်းထားပါသည်။",
+    "download_url": "https://github.com/ChitLay118/SoundBox/releases/latest",
+    "direct_apk_url": "https://github.com/ChitLay118/SoundBox/releases/download/v1.0.0/NOVANEX-Soundbox-v1.0.0-universal-release.apk"
+  }
+}
